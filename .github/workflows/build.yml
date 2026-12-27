@@ -26,13 +26,13 @@ jobs:
 
       - name: Download Gradle
         run: |
-          curl -L -o gradle.zip https://services.gradle.org/distributions/gradle-2.14.1-bin.zip
+          curl -L -o gradle.zip https://services.gradle.org/distributions/gradle-4.4.1-bin.zip
           unzip -q gradle.zip
 
       - name: Build mod
         run: |
-          chmod +x gradle-2.14.1/bin/gradle
-          ./gradle-2.14.1/bin/gradle setupCIWorkspace build --stacktrace
+          chmod +x gradle-4.4.1/bin/gradle
+          ./gradle-4.4.1/bin/gradle setupCIWorkspace build --stacktrace
 
       - uses: actions/upload-artifact@v4
         with:
