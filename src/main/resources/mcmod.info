@@ -1,0 +1,16 @@
+[
+{
+  "modid": "elementalwand",
+  "name": "Elemental Wand",
+  "description": "One wand, five elements, fifty skills.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Wesley"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
