@@ -3,7 +3,11 @@ buildscript {
         mavenCentral()
         maven {
             name = "forge"
-            url = "http://files.minecraftforge.net/maven"
+            url = "https://maven.minecraftforge.net/"
+        }
+        maven {
+            name = "sonatype"
+            url = "https://oss.sonatype.org/content/repositories/snapshots/"
         }
     }
     dependencies {
@@ -13,13 +17,16 @@ buildscript {
 
 apply plugin: 'forge'
 
-version = "2.0.0"
+version = "1.0"
 group = "com.wesley.elementalwand"
 archivesBaseName = "elementalwand"
 
 minecraft {
     version = "1.7.10-10.13.4.1614-1.7.10"
     runDir = "run"
+}
+
+dependencies {
 }
 
 processResources {
